@@ -29,6 +29,7 @@ My goal is to build practical cybersecurity knowledge while improving my technic
 | 5 | [Wave a Flag](05-wave-a-flag/README.md) | Linux commands, file permissions, executable analysis |
 | 6 | [convertme.py](06-convertme-py/README.md) | Python execution, Linux troubleshooting, binary conversion |
 | 7 | [Whats A Net Cat?](07-whats-a-net-cat/README.md) | Linux commands, hostnames and ports, establishing TCP connections, remote network services |
+| 8 | [Nice netcat](08-nice-netcat/README.md) | Netcat, ASCII decoding, Python lists, for loops, chr() and ord() functions |
 
 ## Tools and Technologies
 
@@ -38,6 +39,8 @@ My goal is to build practical cybersecurity knowledge while improving my technic
 - Markdown
 - CyLab Security Academy
 - Basic hexadecimal, decimal, binary, and ASCII conversions
+- Python 3
+- Netcat (nc)
 
 ## Current Learning Focus
 
