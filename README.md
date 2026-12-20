@@ -30,6 +30,7 @@ My goal is to build practical cybersecurity knowledge while improving my technic
 | 6 | [convertme.py](06-convertme-py/README.md) | Python execution, Linux troubleshooting, binary conversion |
 | 7 | [Whats A Net Cat?](07-whats-a-net-cat/README.md) | Linux commands, hostnames and ports, establishing TCP connections, remote network services |
 | 8 | [Nice netcat](08-nice-netcat/README.md) | Netcat, ASCII decoding, Python lists, for loops, chr() and ord() functions |
+| 9 | [Tab, Tab, Attack](09-tab-tab-attack/README.md) | Linux directory navigation, Tab completion, ZIP extraction, ELF executable identification and execution |
 
 ## Tools and Technologies
 
@@ -41,6 +42,9 @@ My goal is to build practical cybersecurity knowledge while improving my technic
 - Basic hexadecimal, decimal, binary, and ASCII conversions
 - Python 3
 - Netcat (nc)
+- wget
+- unzip
+- Bash tab completion
 
 ## Current Learning Focus
 
